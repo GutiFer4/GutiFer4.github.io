@@ -1,7 +1,7 @@
 import { config } from './config';
 export const heroData = {
   name: 'Marcos Gutiérrez Fernández',
-  title: 'Especialista en Ciberseguridad y Hacking Ético',
+  title: 'Especialista en Ciberseguridad y Cloud & DevOps',
   description: 'Formado en SMR, ASIR (especialidad en ciberseguridad) y un Máster en Ciberseguridad en DIGITECH. Apasionado por proteger sistemas, analizar vulnerabilidades y crear soluciones seguras. Actualmente trabajando como CLoud DevOps en VML The Cocktail',
   profilePicture: '/perfil.jpg',
   skills: [
