@@ -2,7 +2,7 @@ export interface Proyecto {
   id: number;
   titulo: string;
   resumen: string;
-  imagenes: string[];
+//  imagenes: string[];
   etiquetas: string[];
   detalles: {
     reto: string;
