@@ -2,7 +2,7 @@ import { config } from './config';
 export const heroData = {
   name: 'Marcos Gutiérrez Fernández',
   title: 'Especialista en Ciberseguridad y Cloud & DevOps',
-  description: 'Formado en SMR, ASIR (especialidad en ciberseguridad) y un Máster en Ciberseguridad en DIGITECH. Apasionado por proteger sistemas, analizar vulnerabilidades y crear soluciones seguras. Actualmente trabajando como CLoud DevOps en The Cocktail',
+  description: 'Formado en SMR, ASIR (especialidad en ciberseguridad) y un Máster en Ciberseguridad en DIGITECH. Apasionado por proteger sistemas, analizar vulnerabilidades y crear soluciones seguras. Actualmente trabajando como Cloud DevOps en The Cocktail',
   profilePicture: '/perfil.jpg',
   skills: [
     'Cloud',
