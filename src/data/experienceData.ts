@@ -8,7 +8,7 @@ export type Job = {
 export const jobs: Job[] = [
   {
     title: "Cloud & DevOps Engineer",
-    company: "VML The Cocktail",
+    company: "The Cocktail",
     dates: "11/2025 - Actualidad",
     description: [
       "Diseño, creación y gestión de infraestructura como código (IaC) utilizando Terraform para entornos cloud.",
